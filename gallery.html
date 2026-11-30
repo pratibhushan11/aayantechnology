@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gallery | Aayan Technovation Pvt. Ltd.</title>
+  <meta name="description" content="Photos from Aayan Technovation training programs and activities.">
+  <meta name="theme-color" content="#1B2A6B">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <!-- Bootstrap 5.3 + Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Fonts: Archivo (headings) and Mukta (body, supports Nepali) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a class="visually-hidden-focusable position-absolute top-0 start-0 m-2 p-2 bg-white z-3" href="#main">Skip to main content</a>
+
+  <!-- ================= Top bar ================= -->
+  <div class="topbar py-2 d-none d-md-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex gap-4">
+        <span><i class="bi bi-geo-alt-fill me-1"></i> Tokha-10, Shreejana Tole, Kathmandu, Nepal</span>
+        <a href="mailto:n_abhu@yahoo.com"><i class="bi bi-envelope-fill me-1"></i> n_abhu@yahoo.com</a>
+      </div>
+      <div class="d-flex gap-4">
+        <a href="tel:+97714951990"><i class="bi bi-telephone-fill me-1"></i> +977-01-4951990</a>
+        <a href="tel:+9779841615007"><i class="bi bi-phone-fill me-1"></i> +977-9841615007</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Navbar ================= -->
+  <nav id="mainNav" class="navbar navbar-expand-lg sticky-top py-2" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/images/atpl-icon.png" alt="ATPL logo" height="50" width="60" style="object-fit:contain">
+        <span class="brand-name">
+          <strong>AAYAN TECHNOVATION</strong>
+          <small class="np">आयान टेक्नोभेसन प्रा.लि.</small>
+        </span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="training.html">Training</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-atpl" href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ================= Page banner ================= -->
+    <section class="page-banner">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Gallery</li>
+          </ol>
+        </nav>
+        <h1>Gallery</h1>
+        <p>Moments from our training programs and professional activities.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <button class="gallery-btn" data-bs-toggle="modal" data-bs-target="#galleryModal" data-caption="Participants of the Primavera P6 and AutoCAD 2025 training">
+              <img src="assets/images/training-group.jpg" alt="Group photo of training participants with the course banner">
+              <span><i class="bi bi-arrows-fullscreen me-2"></i>Primavera P6 and AutoCAD 2025 batch</span>
+            </button>
+          </div>
+          <div class="col-md-6">
+            <button class="gallery-btn" data-bs-toggle="modal" data-bs-target="#galleryModal" data-caption="Hands-on session with trainees working on laptops">
+              <img src="assets/images/training-class.jpg" alt="Trainees in a classroom working on laptops">
+              <span><i class="bi bi-arrows-fullscreen me-2"></i>Hands-on classroom session</span>
+            </button>
+          </div>
+          <!-- Add more photos: copy a block above, put your image in assets/images and change src, alt and caption -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery lightbox -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryCaption" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-dark border-0">
+          <div class="modal-header border-0">
+            <h2 class="modal-title h6 text-white" id="galleryCaption"></h2>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body pt-0"><img id="galleryImg" src="" alt="" class="img-fluid w-100 rounded"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= Call to action ================= -->
+    <section class="section pt-0">
+      <div class="container">
+        <div class="cta-band d-lg-flex align-items-center justify-content-between gap-4">
+          <div>
+            <h2 class="h2 fw-bold mb-2">Want to be in our next photo?</h2>
+            <p class="mb-3 mb-lg-0">Join an upcoming training batch.</p>
+          </div>
+          <div class="d-flex flex-wrap gap-2 flex-shrink-0 me-lg-5">
+            <a href="training.html" class="btn btn-light fw-semibold px-4 py-3">Enrol now</a>
+            <a href="tel:+9779841615007" class="btn btn-outline-light fw-semibold px-4 py-3"><i class="bi bi-telephone me-1"></i> Call now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer class="pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="bg-white rounded-3 p-2"><img src="assets/images/atpl-icon.png" alt="" height="44"></span>
+            <div>
+              <div class="fw-bold text-white display-font" style="color:#fff">AAYAN TECHNOVATION PVT. LTD.</div>
+              <div class="np small">आयान टेक्नोभेसन प्रा.लि.</div>
+            </div>
+          </div>
+          <p class="small mb-0">Multi-disciplinary engineering consulting and professional training, established in 2022. Reg. No. 290455/78/079 | PAN/VAT 610281255.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2 class="h6 text-white fw-bold mb-3">Company</h2>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="team.html">Management board</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2 class="h6 text-white fw-bold mb-3">What we do</h2>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="training.html">Training courses</a></li>
+            <li><a href="services.html">Civil engineering</a></li>
+            <li><a href="services.html">IT consulting</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h2 class="h6 text-white fw-bold mb-3">Get in touch</h2>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><i class="bi bi-geo-alt me-2"></i>Tokha-10, Shreejana Tole, Kathmandu, Nepal</li>
+            <li><i class="bi bi-telephone me-2"></i><a href="tel:+97714951990">+977-01-4951990</a></li>
+            <li><i class="bi bi-phone me-2"></i><a href="tel:+9779841615007">+977-9841615007</a></li>
+            <li><i class="bi bi-envelope me-2"></i><a href="mailto:n_abhu@yahoo.com">n_abhu@yahoo.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+        <div class="footer-motto">LEARN<span>|</span>GROW<span>|</span>ACHIEVE</div>
+        <div>© <span id="year"></span> Aayan Technovation Pvt. Ltd. Your success, our commitment.</div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
